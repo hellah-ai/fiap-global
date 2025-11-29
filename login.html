@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Faça login ou crie sua conta no VacinaFácil">
+  <title>Login - VacinaFácil</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo">💉 VacinaFácil</a>
+        <nav>
+          <a href="index.html" class="btn btn-secondary btn-sm">Voltar</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container" style="padding-top: 64px; padding-bottom: 64px;">
+      <div style="max-width: 500px; margin: 0 auto;">
+        
+        <!-- Login Tab -->
+        <div id="login-tab" class="card">
+          <div class="card-header" style="text-align: center;">
+            <div style="font-size: 64px; margin-bottom: 16px;">🔐</div>
+            <h1 class="card-title">Entrar</h1>
+            <p class="card-subtitle">
+              Acesse sua conta para agendar vacinas e gerenciar sua carteira
+            </p>
+          </div>
+          
+          <form id="form-login">
+            <div class="card-body">
+              <div class="form-group">
+                <label for="login-email" class="form-label">E-mail ou CPF</label>
+                <input 
+                  type="text" 
+                  id="login-email" 
+                  class="form-input" 
+                  placeholder="seu@email.com ou 000.000.000-00"
+                  required
+                  autocomplete="username"
+                >
+              </div>
+              
+              <div class="form-group">
+                <label for="login-senha" class="form-label">Senha</label>
+                <input 
+                  type="password" 
+                  id="login-senha" 
+                  class="form-input" 
+                  placeholder="Digite sua senha"
+                  required
+                  autocomplete="current-password"
+                >
+              </div>
+              
+              <div class="alert alert-info">
+                💡 <strong>Primeira vez?</strong> Crie sua conta na aba "Cadastrar"
+              </div>
+            </div>
+            
+            <div class="card-footer">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Entrar
+              </button>
+              <button type="button" id="btn-switch-to-register" class="btn btn-secondary" style="width: 100%; margin-top: 12px;">
+                Criar conta
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Register Tab -->
+        <div id="register-tab" class="card" style="display: none;">
+          <div class="card-header" style="text-align: center;">
+            <div style="font-size: 64px; margin-bottom: 16px;">✨</div>
+            <h1 class="card-title">Criar Conta</h1>
+            <p class="card-subtitle">
+              Cadastre-se gratuitamente e comece a usar o VacinaFácil
+            </p>
+          </div>
+          
+          <form id="form-register">
+            <div class="card-body">
+              <div class="form-group">
+                <label for="register-nome" class="form-label">Nome Completo</label>
+                <input 
+                  type="text" 
+                  id="register-nome" 
+                  class="form-input" 
+                  placeholder="Seu nome completo"
+                  required
+                  autocomplete="name"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="register-cpf" class="form-label">CPF</label>
+                <input 
+                  type="text" 
+                  id="register-cpf" 
+                  class="form-input" 
+                  placeholder="000.000.000-00"
+                  required
+                  autocomplete="off"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="register-nascimento" class="form-label">Data de Nascimento</label>
+                <input 
+                  type="date" 
+                  id="register-nascimento" 
+                  class="form-input"
+                  required
+                  autocomplete="bday"
+                >
+              </div>
+              
+              <div class="form-group">
+                <label for="register-email" class="form-label">E-mail</label>
+                <input 
+                  type="email" 
+                  id="register-email" 
+                  class="form-input" 
+                  placeholder="seu@email.com"
+                  required
+                  autocomplete="email"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="register-telefone" class="form-label">Telefone (opcional)</label>
+                <input 
+                  type="tel" 
+                  id="register-telefone" 
+                  class="form-input" 
+                  placeholder="(11) 98765-4321"
+                  autocomplete="tel"
+                >
+              </div>
+              
+              <div class="form-group">
+                <label for="register-senha" class="form-label">Senha</label>
+                <input 
+                  type="password" 
+                  id="register-senha" 
+                  class="form-input" 
+                  placeholder="Mínimo 6 caracteres"
+                  required
+                  minlength="6"
+                  autocomplete="new-password"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="register-confirmar-senha" class="form-label">Confirmar Senha</label>
+                <input 
+                  type="password" 
+                  id="register-confirmar-senha" 
+                  class="form-input" 
+                  placeholder="Digite a senha novamente"
+                  required
+                  autocomplete="new-password"
+                >
+              </div>
+            </div>
+            
+            <div class="card-footer">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Criar Conta
+              </button>
+              <button type="button" id="btn-switch-to-login" class="btn btn-secondary" style="width: 100%; margin-top: 12px;">
+                Já tenho conta
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-disclaimer">
+          <p class="text-sm text-secondary">
+            <strong>⚠️ Protótipo Acadêmico</strong> - 
+            Sistema de autenticação simulado usando localStorage
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
+

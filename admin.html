@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Painel administrativo com estatísticas e gestão de estoque">
+  <title>Painel Administrativo - VacinaFácil</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo">💉 VacinaFácil</a>
+        <nav class="flex gap-sm">
+          <a href="buscar-vacinas.html" class="btn btn-secondary btn-sm">Buscar Vacinas</a>
+          <a href="carteira.html" class="btn btn-secondary btn-sm">Carteira</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container" style="padding-top: 32px; padding-bottom: 64px;">
+      <h1 class="mb-md">Painel Administrativo</h1>
+      <p class="text-secondary mb-xl">
+        Visão geral da cobertura vacinal e gestão de estoque
+      </p>
+
+      <!-- KPIs -->
+      <div class="grid grid-4 mb-xl">
+        <div class="stat-card">
+          <div id="kpi-doses" class="stat-value">-</div>
+          <div class="stat-label">Doses Aplicadas</div>
+        </div>
+        
+        <div class="stat-card">
+          <div id="kpi-agendamentos" class="stat-value">-</div>
+          <div class="stat-label">Agendamentos Futuros</div>
+        </div>
+        
+        <div class="stat-card">
+          <div id="kpi-cobertura" class="stat-value">-</div>
+          <div class="stat-label">Cobertura Geral</div>
+        </div>
+        
+        <div class="stat-card">
+          <div id="kpi-estoques" class="stat-value" style="color: var(--warning);">-</div>
+          <div class="stat-label">Estoques Críticos</div>
+        </div>
+      </div>
+
+      <!-- Chart -->
+      <section class="mb-xl">
+        <div class="card">
+          <div class="card-body">
+            <div style="height: 400px;">
+              <canvas id="chartCobertura"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mapa de Calor -->
+      <section class="mb-xl">
+        <h2 class="mb-lg">Cobertura por Bairro</h2>
+        <div id="mapa-calor" class="grid grid-4">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </section>
+
+      <!-- Tabela de Estoque -->
+      <section class="mb-xl">
+        <h2 class="mb-lg">Controle de Estoque</h2>
+        <div id="tabela-estoque">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-disclaimer">
+          <p class="text-sm text-secondary">
+            <strong>⚠️ Protótipo Acadêmico</strong> - 
+            Dados fictícios para fins educacionais
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/header.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

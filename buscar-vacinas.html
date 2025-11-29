@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Busque e agende vacinas em postos de saúde próximos a você">
+  <title>Buscar Vacinas - VacinaFácil</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo">💉 VacinaFácil</a>
+        <nav class="flex gap-sm">
+          <a href="carteira.html" class="btn btn-secondary btn-sm">Minha Carteira</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container" style="padding-top: 32px; padding-bottom: 64px;">
+      <h1 class="mb-md">Buscar Vacinas Disponíveis</h1>
+      <p class="text-secondary mb-xl">
+        Encontre postos de saúde próximos com as vacinas que você precisa
+      </p>
+
+      <!-- Filters -->
+      <div class="filters">
+        <div class="filters-grid">
+          <div class="form-group">
+            <label for="filtro-vacina" class="form-label">Tipo de Vacina</label>
+            <select id="filtro-vacina" class="form-select">
+              <option value="">Todas as vacinas</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="filtro-faixa-etaria" class="form-label">Faixa Etária</label>
+            <select id="filtro-faixa-etaria" class="form-select">
+              <option value="">Todas as idades</option>
+              <option value="0-5">0-5 anos</option>
+              <option value="6-17">6-17 anos</option>
+              <option value="18-59">18-59 anos</option>
+              <option value="60+">60+ anos</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="filtro-localizacao" class="form-label">Localização</label>
+            <input 
+              type="text" 
+              id="filtro-localizacao" 
+              class="form-input" 
+              placeholder="Bairro ou CEP"
+            >
+          </div>
+          
+          <div class="form-group">
+            <label for="filtro-data" class="form-label">Data Desejada</label>
+            <input 
+              type="date" 
+              id="filtro-data" 
+              class="form-input"
+            >
+          </div>
+        </div>
+        
+        <div class="flex gap-sm mt-md">
+          <button id="btn-aplicar-filtros" class="btn btn-primary">
+            Buscar
+          </button>
+          <button id="btn-limpar-filtros" class="btn btn-secondary">
+            Limpar Filtros
+          </button>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="two-col mt-xl">
+        <div>
+          <h2 class="mb-lg">Postos Disponíveis</h2>
+          <div id="postos-list" class="stack-lg">
+            <!-- Postos will be rendered here by JavaScript -->
+          </div>
+        </div>
+        
+        <div class="desktop-only">
+          <h2 class="mb-lg">Mapa</h2>
+          <div class="card" style="min-height: 400px; display: flex; align-items: center; justify-content: center; background-color: var(--background-secondary);">
+            <div style="text-align: center; color: var(--text-tertiary);">
+              <div style="font-size: 48px; margin-bottom: 16px;">🗺️</div>
+              <p>Mapa Simulado</p>
+              <p class="text-xs">Visualização de postos próximos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal de Agendamento -->
+  <div id="modal-agendamento" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 class="modal-title">Agendar Vacinação</h2>
+        <button class="modal-close" onclick="closeModal('modal-agendamento')">&times;</button>
+      </div>
+      
+      <form id="form-agendamento">
+        <div class="modal-body">
+          <div class="card mb-lg" style="background-color: var(--background-primary);">
+            <div class="card-body">
+              <h4 id="modal-posto-nome" class="mb-xs">-</h4>
+              <p id="modal-posto-endereco" class="text-sm text-secondary">-</p>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="agendamento-vacina" class="form-label">Vacina</label>
+            <select id="agendamento-vacina" class="form-select" required>
+              <option value="">Selecione a vacina</option>
+            </select>
+          </div>
+          
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="agendamento-data" class="form-label">Data</label>
+              <input type="date" id="agendamento-data" class="form-input" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="agendamento-horario" class="form-label">Horário</label>
+              <select id="agendamento-horario" class="form-select" required>
+                <option value="">Selecione o horário</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="divider"></div>
+          
+          <h4 class="mb-md">Dados do Paciente</h4>
+          
+          <div id="paciente-dados-logado" style="display: none;">
+            <div class="alert alert-success mb-md">
+              <strong>✓ Dados do usuário logado serão usados automaticamente</strong>
+              <p class="text-sm mt-xs" id="user-info-display"></p>
+            </div>
+          </div>
+          
+          <div id="paciente-dados-form">
+            <div class="form-group">
+              <label for="paciente-nome" class="form-label">Nome Completo</label>
+              <input type="text" id="paciente-nome" class="form-input" required>
+            </div>
+            
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="paciente-cpf" class="form-label">CPF</label>
+                <input type="text" id="paciente-cpf" class="form-input" placeholder="000.000.000-00" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="paciente-nascimento" class="form-label">Data de Nascimento</label>
+                <input type="date" id="paciente-nascimento" class="form-input" required>
+              </div>
+            </div>
+            
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="paciente-telefone" class="form-label">Telefone</label>
+                <input type="tel" id="paciente-telefone" class="form-input" placeholder="(11) 98765-4321">
+              </div>
+              
+              <div class="form-group">
+                <label for="paciente-email" class="form-label">E-mail</label>
+                <input type="email" id="paciente-email" class="form-input" placeholder="seu@email.com">
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="modal-footer">
+          <button type="button" id="btn-cancelar-agendamento" class="btn btn-secondary">
+            Cancelar
+          </button>
+          <button type="submit" class="btn btn-primary">
+            Confirmar Agendamento
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal de Confirmação -->
+  <div id="modal-confirmacao" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 class="modal-title">Agendamento Confirmado! ✓</h2>
+        <button class="modal-close" onclick="closeModal('modal-confirmacao')">&times;</button>
+      </div>
+      
+      <div class="modal-body">
+        <div class="alert alert-success mb-lg">
+          Seu agendamento foi realizado com sucesso!
+        </div>
+        
+        <div class="card" style="background-color: var(--background-primary);">
+          <div class="card-body">
+            <div class="mb-md">
+              <strong>Código do Agendamento:</strong><br>
+              <span id="confirmacao-codigo" style="font-size: 24px; font-weight: 700; color: var(--accent);">-</span>
+            </div>
+            
+            <div class="mb-sm">
+              <strong>Vacina:</strong> <span id="confirmacao-vacina">-</span>
+            </div>
+            
+            <div class="mb-sm">
+              <strong>Local:</strong> <span id="confirmacao-posto">-</span>
+            </div>
+            
+            <div class="mb-sm">
+              <strong>Data:</strong> <span id="confirmacao-data">-</span>
+            </div>
+            
+            <div>
+              <strong>Horário:</strong> <span id="confirmacao-horario">-</span>
+            </div>
+          </div>
+        </div>
+        
+        <p class="text-sm text-secondary mt-lg">
+          💡 <strong>Dica:</strong> Adicione este compromisso à sua agenda e chegue com 10 minutos de antecedência. 
+          Leve um documento com foto e sua carteira de vacinação (se tiver).
+        </p>
+      </div>
+      
+      <div class="modal-footer">
+        <button id="btn-fechar-confirmacao" class="btn btn-primary">
+          Fechar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/header.js"></script>
+  <script src="assets/js/buscar.js"></script>
+</body>
+</html>

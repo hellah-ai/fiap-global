@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Acesse sua carteira digital de vacinação">
+  <title>Carteira Digital - VacinaFácil</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  
+  <style>
+    @media print {
+      #login-screen,
+      .no-print {
+        display: none !important;
+      }
+      
+      #carteira-screen {
+        display: block !important;
+      }
+      
+      .card {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="no-print">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo">💉 VacinaFácil</a>
+        <nav class="flex gap-sm">
+          <a href="buscar-vacinas.html" class="btn btn-secondary btn-sm">Buscar Vacinas</a>
+          <button id="btn-logout" class="btn btn-secondary btn-sm" style="display: none;">
+            Sair
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login Screen -->
+  <div id="login-screen">
+    <div class="container" style="padding-top: 64px; padding-bottom: 64px;">
+      <div style="max-width: 500px; margin: 0 auto;">
+        <div class="card">
+          <div class="card-header" style="text-align: center;">
+            <div style="font-size: 64px; margin-bottom: 16px;">📱</div>
+            <h1 class="card-title">Carteira Digital de Vacinação</h1>
+            <p class="card-subtitle">
+              Acesse seu histórico completo de vacinação
+            </p>
+          </div>
+          
+          <form id="form-login">
+            <div class="card-body">
+              <div class="form-group">
+                <label for="login-cpf" class="form-label">CPF</label>
+                <input 
+                  type="text" 
+                  id="login-cpf" 
+                  class="form-input" 
+                  placeholder="000.000.000-00"
+                  required
+                >
+              </div>
+              
+              <div class="form-group">
+                <label for="login-nascimento" class="form-label">Data de Nascimento</label>
+                <input 
+                  type="date" 
+                  id="login-nascimento" 
+                  class="form-input"
+                  required
+                >
+              </div>
+              
+              <div class="alert alert-info">
+                💡 Para testar, use CPF: <strong>123.456.789-00</strong>
+              </div>
+            </div>
+            
+            <div class="card-footer">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Acessar Carteira
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carteira Screen -->
+  <div id="carteira-screen" style="display: none;">
+    <div class="container" style="padding-top: 32px; padding-bottom: 64px;">
+      <!-- User Header -->
+      <div class="card mb-xl">
+        <div class="card-body">
+          <div class="flex justify-between items-center mb-md">
+            <div>
+              <h1 id="user-nome" class="mb-xs">-</h1>
+              <p id="user-cpf" class="text-secondary">-</p>
+            </div>
+            <div class="no-print">
+              <button id="btn-exportar" class="btn btn-secondary btn-sm">
+                📄 Exportar
+              </button>
+            </div>
+          </div>
+          
+          <div>
+            <div class="flex justify-between items-center mb-sm">
+              <span class="text-sm font-semibold">Carteira Completa</span>
+              <span id="completude-valor" class="text-sm font-bold text-accent">0%</span>
+            </div>
+            <div class="progress">
+              <div id="completude-bar" class="progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex gap-sm mb-xl no-print">
+        <button id="btn-add-manual" class="btn btn-primary">
+          ➕ Adicionar Vacina
+        </button>
+      </div>
+
+      <!-- Vacinas Tomadas -->
+      <section class="mb-xl">
+        <h2 class="mb-lg">Vacinas Tomadas</h2>
+        <div id="vacinas-tomadas-list">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </section>
+
+      <!-- Vacinas Pendentes/Atrasadas -->
+      <section class="mb-xl">
+        <h2 class="mb-lg">Vacinas Pendentes e Atrasadas</h2>
+        <div id="vacinas-pendentes-list" class="grid grid-2">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </section>
+
+      <!-- Próximas Doses -->
+      <section class="mb-xl">
+        <h2 class="mb-lg">Próximas Doses Programadas</h2>
+        <div id="proximas-doses-list" class="grid grid-3">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Modal Add Vacina -->
+  <div id="modal-add-vacina" class="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 class="modal-title">Adicionar Vacina Manualmente</h2>
+        <button class="modal-close" onclick="closeModal('modal-add-vacina')">&times;</button>
+      </div>
+      
+      <form id="form-add-vacina">
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="add-vacina-tipo" class="form-label">Tipo de Vacina</label>
+            <select id="add-vacina-tipo" class="form-select" required>
+              <option value="">Selecione a vacina</option>
+            </select>
+          </div>
+          
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="add-vacina-dose" class="form-label">Dose</label>
+              <input type="number" id="add-vacina-dose" class="form-input" min="1" value="1" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="add-vacina-data" class="form-label">Data de Aplicação</label>
+              <input type="date" id="add-vacina-data" class="form-input" required>
+            </div>
+          </div>
+          
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="add-vacina-lote" class="form-label">Lote</label>
+              <input type="text" id="add-vacina-lote" class="form-input" placeholder="Ex: AB123456" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="add-vacina-fabricante" class="form-label">Fabricante</label>
+              <input type="text" id="add-vacina-fabricante" class="form-input" placeholder="Ex: Pfizer" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="add-vacina-local" class="form-label">Local de Aplicação</label>
+            <input type="text" id="add-vacina-local" class="form-input" placeholder="Ex: UBS Vila Mariana" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="add-vacina-profissional" class="form-label">Profissional (opcional)</label>
+            <input type="text" id="add-vacina-profissional" class="form-input" placeholder="Ex: Enf. Maria Silva - COREN 123456">
+          </div>
+        </div>
+        
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="closeModal('modal-add-vacina')">
+            Cancelar
+          </button>
+          <button type="submit" class="btn btn-primary">
+            Adicionar
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/header.js"></script>
+  <script src="assets/js/carteira.js"></script>
+  
+  <script>
+    // Populate vaccine select in add modal
+    document.addEventListener('DOMContentLoaded', async () => {
+      const vacinas = await loadJSON('assets/data/vacinas.json');
+      const select = document.getElementById('add-vacina-tipo');
+      
+      if (vacinas && select) {
+        vacinas.forEach(vacina => {
+          const option = document.createElement('option');
+          option.value = vacina.id;
+          option.textContent = vacina.nome;
+          select.appendChild(option);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

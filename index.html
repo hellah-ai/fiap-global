@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VacinaFácil - Plataforma digital para agendamento de vacinas e gestão da carteira de vacinação">
+  <title>VacinaFácil - Vacinação Digital Simplificada</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">💉 VacinaFácil</div>
+        <nav>
+          <a href="buscar-vacinas.html" class="btn btn-secondary btn-sm">Buscar Vacinas</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">Vacinação Digital Simplificada</h1>
+        <p class="hero-subtitle">
+          Agende suas vacinas, acompanhe sua carteira digital e mantenha sua saúde em dia. 
+          Tudo em um só lugar, de forma rápida e segura.
+        </p>
+        <div class="hero-cta">
+          <button id="btn-buscar-vacinas" class="btn btn-primary btn-lg">
+            Consultar Vacinas Disponíveis
+          </button>
+          <button id="btn-acessar-carteira" class="btn btn-secondary btn-lg">
+            Acessar Minha Carteira
+          </button>
+          <a href="login.html" class="btn btn-secondary btn-lg" style="text-decoration: none;">
+            Entrar / Criar Conta
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O Problema -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">O Problema da Vacinação no Brasil</h2>
+        <p class="section-subtitle">
+          A cobertura vacinal vem caindo nos últimos anos, colocando em risco a saúde pública
+        </p>
+      </div>
+      
+      <div class="grid grid-3">
+        <div class="stat-card">
+          <div class="stat-value">68%</div>
+          <div class="stat-label">Cobertura Atual</div>
+          <p class="text-sm mt-md text-secondary">
+            Abaixo da meta de 95% recomendada pela OMS
+          </p>
+        </div>
+        
+        <div class="stat-card">
+          <div class="stat-value">3h</div>
+          <div class="stat-label">Tempo Médio de Espera</div>
+          <p class="text-sm mt-md text-secondary">
+            Filas longas desestimulam a vacinação
+          </p>
+        </div>
+        
+        <div class="stat-card">
+          <div class="stat-value">42%</div>
+          <div class="stat-label">Carteiras Desatualizadas</div>
+          <p class="text-sm mt-md text-secondary">
+            Dificuldade em acompanhar o histórico vacinal
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nossa Solução -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Nossa Solução</h2>
+        <p class="section-subtitle">
+          Tecnologia para facilitar o acesso à vacinação e melhorar a cobertura vacinal
+        </p>
+      </div>
+      
+      <div class="grid grid-4">
+        <div class="card">
+          <div class="card-header">
+            <div style="font-size: 40px; margin-bottom: 16px;">🔍</div>
+            <h3 class="card-title">Busca Inteligente</h3>
+          </div>
+          <div class="card-body">
+            <p class="text-secondary">
+              Encontre postos próximos com as vacinas que você precisa em tempo real
+            </p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-header">
+            <div style="font-size: 40px; margin-bottom: 16px;">📅</div>
+            <h3 class="card-title">Agendamento Online</h3>
+          </div>
+          <div class="card-body">
+            <p class="text-secondary">
+              Agende sua vacinação e evite filas. Escolha o melhor horário para você
+            </p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-header">
+            <div style="font-size: 40px; margin-bottom: 16px;">📱</div>
+            <h3 class="card-title">Carteira Digital</h3>
+          </div>
+          <div class="card-body">
+            <p class="text-secondary">
+              Acesse seu histórico completo de vacinação a qualquer momento
+            </p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-header">
+            <div style="font-size: 40px; margin-bottom: 16px;">🔔</div>
+            <h3 class="card-title">Lembretes Automáticos</h3>
+          </div>
+          <div class="card-body">
+            <p class="text-secondary">
+              Receba alertas sobre vacinas pendentes e doses de reforço
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Como Funciona</h2>
+        <p class="section-subtitle">
+          Três passos simples para manter sua vacinação em dia
+        </p>
+      </div>
+      
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-header">
+            <div style="width: 48px; height: 48px; background-color: var(--accent); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; margin-bottom: 16px;">1</div>
+            <h3 class="card-title">Buscar</h3>
+          </div>
+          <div class="card-body">
+            <p class="text-secondary">
+              Pesquise vacinas disponíveis nos postos de saúde próximos a você. 
+              Filtre por tipo, localização e disponibilidade.
+            </p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-header">
+            <div style="width: 48px; height: 48px; background-color: var(--accent); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; margin-bottom: 16px;">2</div>
+            <h3 class="card-title">Agendar</h3>
+          </div>
+          <div class="card-body">
+            <p class="text-secondary">
+              Escolha o melhor horário e agende sua vacinação online. 
+              Receba confirmação imediata com código de agendamento.
+            </p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-header">
+            <div style="width: 48px; height: 48px; background-color: var(--accent); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; margin-bottom: 16px;">3</div>
+            <h3 class="card-title">Vacinar</h3>
+          </div>
+          <div class="card-body">
+            <p class="text-secondary">
+              Compareça no horário agendado e tenha sua vacinação registrada 
+              automaticamente na carteira digital.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-links">
+          <a href="buscar-vacinas.html">Buscar Vacinas</a>
+          <a href="carteira.html">Carteira Digital</a>
+          <a href="admin.html">Painel Administrativo</a>
+          <a href="login.html">Entrar / Criar Conta</a>
+        </div>
+        
+        <div class="footer-disclaimer">
+          <p>
+            <strong>⚠️ Protótipo Acadêmico</strong><br>
+            Este é um projeto educacional desenvolvido para fins acadêmicos. 
+            Todos os dados apresentados são fictícios e armazenados apenas no seu navegador (localStorage). 
+            Não há backend real ou integração com sistemas de saúde.
+          </p>
+          <p class="mt-md text-xs">
+            © 2024 VacinaFácil - FIAP Global Solution
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/header.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

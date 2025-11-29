@@ -1,0 +1,134 @@
+[
+  {
+    "id": "covid-19",
+    "nome": "COVID-19",
+    "descricao": "Vacina contra o coronavírus SARS-CoV-2",
+    "minAge": 6,
+    "maxAge": 120,
+    "doses": 2,
+    "intervaloDias": 90,
+    "fabricantes": ["Pfizer", "AstraZeneca", "CoronaVac", "Janssen"],
+    "categoria": "viral"
+  },
+  {
+    "id": "influenza",
+    "nome": "Influenza (Gripe)",
+    "descricao": "Vacina contra o vírus da gripe",
+    "minAge": 6,
+    "maxAge": 120,
+    "doses": 1,
+    "intervaloDias": 365,
+    "fabricantes": ["Sanofi", "GSK", "Butantan"],
+    "categoria": "viral"
+  },
+  {
+    "id": "hepatite-b",
+    "nome": "Hepatite B",
+    "descricao": "Vacina contra o vírus da hepatite B",
+    "minAge": 0,
+    "maxAge": 120,
+    "doses": 3,
+    "intervaloDias": 60,
+    "fabricantes": ["Butantan", "Merck"],
+    "categoria": "viral"
+  },
+  {
+    "id": "triplice-viral",
+    "nome": "Tríplice Viral (SCR)",
+    "descricao": "Vacina contra sarampo, caxumba e rubéola",
+    "minAge": 1,
+    "maxAge": 49,
+    "doses": 2,
+    "intervaloDias": 30,
+    "fabricantes": ["Serum Institute", "Merck"],
+    "categoria": "viral"
+  },
+  {
+    "id": "febre-amarela",
+    "nome": "Febre Amarela",
+    "descricao": "Vacina contra o vírus da febre amarela",
+    "minAge": 9,
+    "maxAge": 120,
+    "doses": 1,
+    "intervaloDias": 0,
+    "fabricantes": ["Bio-Manguinhos"],
+    "categoria": "viral"
+  },
+  {
+    "id": "dtpa",
+    "nome": "dTpa (Tríplice Bacteriana)",
+    "descricao": "Vacina contra difteria, tétano e coqueluche",
+    "minAge": 0,
+    "maxAge": 120,
+    "doses": 4,
+    "intervaloDias": 60,
+    "fabricantes": ["Sanofi", "GSK"],
+    "categoria": "bacteriana"
+  },
+  {
+    "id": "pneumococica",
+    "nome": "Pneumocócica 13",
+    "descricao": "Vacina contra pneumonia e meningite",
+    "minAge": 0,
+    "maxAge": 5,
+    "doses": 3,
+    "intervaloDias": 60,
+    "fabricantes": ["Pfizer"],
+    "categoria": "bacteriana"
+  },
+  {
+    "id": "meningococica-c",
+    "nome": "Meningocócica C",
+    "descricao": "Vacina contra meningite tipo C",
+    "minAge": 0,
+    "maxAge": 120,
+    "doses": 2,
+    "intervaloDias": 60,
+    "fabricantes": ["GSK", "Novartis"],
+    "categoria": "bacteriana"
+  },
+  {
+    "id": "hpv",
+    "nome": "HPV Quadrivalente",
+    "descricao": "Vacina contra o papilomavírus humano",
+    "minAge": 9,
+    "maxAge": 45,
+    "doses": 2,
+    "intervaloDias": 180,
+    "fabricantes": ["Merck"],
+    "categoria": "viral"
+  },
+  {
+    "id": "rotavirus",
+    "nome": "Rotavírus",
+    "descricao": "Vacina contra gastroenterite por rotavírus",
+    "minAge": 0,
+    "maxAge": 2,
+    "doses": 2,
+    "intervaloDias": 60,
+    "fabricantes": ["GSK", "Merck"],
+    "categoria": "viral"
+  },
+  {
+    "id": "varicela",
+    "nome": "Varicela (Catapora)",
+    "descricao": "Vacina contra o vírus da varicela",
+    "minAge": 1,
+    "maxAge": 120,
+    "doses": 2,
+    "intervaloDias": 90,
+    "fabricantes": ["Merck", "GSK"],
+    "categoria": "viral"
+  },
+  {
+    "id": "hepatite-a",
+    "nome": "Hepatite A",
+    "descricao": "Vacina contra o vírus da hepatite A",
+    "minAge": 1,
+    "maxAge": 120,
+    "doses": 2,
+    "intervaloDias": 180,
+    "fabricantes": ["Merck", "GSK"],
+    "categoria": "viral"
+  }
+]

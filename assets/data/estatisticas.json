@@ -1,0 +1,134 @@
+{
+  "kpis": {
+    "dosesAplicadas": 45678,
+    "agendamentosFuturos": 1234,
+    "coberturaGeral": 68.5,
+    "estoquesCriticos": 5
+  },
+  "coberturaPorFaixaEtaria": [
+    {
+      "faixa": "0-5 anos",
+      "cobertura": 82.3,
+      "meta": 95,
+      "doses": 8945
+    },
+    {
+      "faixa": "6-17 anos",
+      "cobertura": 71.8,
+      "meta": 95,
+      "doses": 12456
+    },
+    {
+      "faixa": "18-59 anos",
+      "cobertura": 58.2,
+      "meta": 80,
+      "doses": 18923
+    },
+    {
+      "faixa": "60+ anos",
+      "cobertura": 79.5,
+      "meta": 90,
+      "doses": 5354
+    }
+  ],
+  "vacinasMaisAplicadas": [
+    {
+      "nome": "COVID-19",
+      "total": 15234,
+      "percentual": 33.4
+    },
+    {
+      "nome": "Influenza",
+      "total": 12456,
+      "percentual": 27.3
+    },
+    {
+      "nome": "Hepatite B",
+      "total": 6789,
+      "percentual": 14.9
+    },
+    {
+      "nome": "Tríplice Viral",
+      "total": 4567,
+      "percentual": 10.0
+    },
+    {
+      "nome": "dTpa",
+      "total": 3890,
+      "percentual": 8.5
+    },
+    {
+      "nome": "Outras",
+      "total": 2742,
+      "percentual": 6.0
+    }
+  ],
+  "coberturaPorBairro": [
+    {
+      "bairro": "Jardim São Paulo",
+      "cobertura": 65.2,
+      "doses": 4523
+    },
+    {
+      "bairro": "Vila Mariana",
+      "cobertura": 78.9,
+      "doses": 6234
+    },
+    {
+      "bairro": "Pinheiros",
+      "cobertura": 82.1,
+      "doses": 7891
+    },
+    {
+      "bairro": "Mooca",
+      "cobertura": 58.3,
+      "doses": 3456
+    },
+    {
+      "bairro": "Santana",
+      "cobertura": 71.5,
+      "doses": 5678
+    },
+    {
+      "bairro": "Tatuapé",
+      "cobertura": 69.8,
+      "doses": 5234
+    },
+    {
+      "bairro": "Butantã",
+      "cobertura": 75.4,
+      "doses": 6123
+    },
+    {
+      "bairro": "Ipiranga",
+      "cobertura": 62.7,
+      "doses": 4539
+    }
+  ],
+  "tendenciaMensal": [
+    {
+      "mes": "Jun/2024",
+      "doses": 3456
+    },
+    {
+      "mes": "Jul/2024",
+      "doses": 3789
+    },
+    {
+      "mes": "Ago/2024",
+      "doses": 4123
+    },
+    {
+      "mes": "Set/2024",
+      "doses": 3890
+    },
+    {
+      "mes": "Out/2024",
+      "doses": 4567
+    },
+    {
+      "mes": "Nov/2024",
+      "doses": 5234
+    }
+  ]
+}

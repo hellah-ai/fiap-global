@@ -1,0 +1,483 @@
+[
+  {
+    "id": "posto-1",
+    "nome": "UBS Jardim São Paulo",
+    "bairro": "Jardim São Paulo",
+    "endereco": "Rua das Flores, 123",
+    "cep": "02050-000",
+    "coordenadas": {
+      "lat": -23.5505,
+      "lng": -46.6333
+    },
+    "telefone": "(11) 3456-7890",
+    "horarioFuncionamento": "Segunda a Sexta: 7h às 17h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 150,
+        "status": "disponivel"
+      },
+      {
+        "id": "influenza",
+        "estoque": 200,
+        "status": "disponivel"
+      },
+      {
+        "id": "hepatite-b",
+        "estoque": 80,
+        "status": "disponivel"
+      },
+      {
+        "id": "triplice-viral",
+        "estoque": 45,
+        "status": "disponivel"
+      },
+      {
+        "id": "febre-amarela",
+        "estoque": 15,
+        "status": "critico"
+      }
+    ],
+    "slots": [
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30"
+    ]
+  },
+  {
+    "id": "posto-2",
+    "nome": "UBS Vila Mariana",
+    "bairro": "Vila Mariana",
+    "endereco": "Av. Domingos de Morais, 456",
+    "cep": "04010-100",
+    "coordenadas": {
+      "lat": -23.5880,
+      "lng": -46.6350
+    },
+    "telefone": "(11) 3789-1234",
+    "horarioFuncionamento": "Segunda a Sexta: 8h às 18h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 220,
+        "status": "disponivel"
+      },
+      {
+        "id": "influenza",
+        "estoque": 180,
+        "status": "disponivel"
+      },
+      {
+        "id": "dtpa",
+        "estoque": 95,
+        "status": "disponivel"
+      },
+      {
+        "id": "pneumococica",
+        "estoque": 60,
+        "status": "disponivel"
+      },
+      {
+        "id": "hpv",
+        "estoque": 12,
+        "status": "critico"
+      }
+    ],
+    "slots": [
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30",
+      "17:00",
+      "17:30"
+    ]
+  },
+  {
+    "id": "posto-3",
+    "nome": "UBS Pinheiros",
+    "bairro": "Pinheiros",
+    "endereco": "Rua Teodoro Sampaio, 789",
+    "cep": "05405-000",
+    "coordenadas": {
+      "lat": -23.5629,
+      "lng": -46.6825
+    },
+    "telefone": "(11) 3567-8901",
+    "horarioFuncionamento": "Segunda a Sexta: 7h às 19h | Sábado: 8h às 12h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 300,
+        "status": "disponivel"
+      },
+      {
+        "id": "influenza",
+        "estoque": 250,
+        "status": "disponivel"
+      },
+      {
+        "id": "hepatite-b",
+        "estoque": 120,
+        "status": "disponivel"
+      },
+      {
+        "id": "triplice-viral",
+        "estoque": 70,
+        "status": "disponivel"
+      },
+      {
+        "id": "varicela",
+        "estoque": 55,
+        "status": "disponivel"
+      },
+      {
+        "id": "meningococica-c",
+        "estoque": 40,
+        "status": "disponivel"
+      }
+    ],
+    "slots": [
+      "07:00",
+      "07:30",
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30",
+      "17:00",
+      "17:30",
+      "18:00",
+      "18:30"
+    ]
+  },
+  {
+    "id": "posto-4",
+    "nome": "UBS Mooca",
+    "bairro": "Mooca",
+    "endereco": "Rua da Mooca, 321",
+    "cep": "03104-000",
+    "coordenadas": {
+      "lat": -23.5505,
+      "lng": -46.5996
+    },
+    "telefone": "(11) 2345-6789",
+    "horarioFuncionamento": "Segunda a Sexta: 8h às 17h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 5,
+        "status": "critico"
+      },
+      {
+        "id": "influenza",
+        "estoque": 160,
+        "status": "disponivel"
+      },
+      {
+        "id": "hepatite-a",
+        "estoque": 75,
+        "status": "disponivel"
+      },
+      {
+        "id": "rotavirus",
+        "estoque": 30,
+        "status": "disponivel"
+      }
+    ],
+    "slots": [
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30"
+    ]
+  },
+  {
+    "id": "posto-5",
+    "nome": "UBS Santana",
+    "bairro": "Santana",
+    "endereco": "Av. Cruzeiro do Sul, 654",
+    "cep": "02031-000",
+    "coordenadas": {
+      "lat": -23.5075,
+      "lng": -46.6289
+    },
+    "telefone": "(11) 2987-6543",
+    "horarioFuncionamento": "Segunda a Sexta: 7h às 18h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 180,
+        "status": "disponivel"
+      },
+      {
+        "id": "influenza",
+        "estoque": 0,
+        "status": "indisponivel"
+      },
+      {
+        "id": "dtpa",
+        "estoque": 110,
+        "status": "disponivel"
+      },
+      {
+        "id": "febre-amarela",
+        "estoque": 85,
+        "status": "disponivel"
+      },
+      {
+        "id": "hpv",
+        "estoque": 50,
+        "status": "disponivel"
+      }
+    ],
+    "slots": [
+      "07:00",
+      "07:30",
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30",
+      "17:00",
+      "17:30"
+    ]
+  },
+  {
+    "id": "posto-6",
+    "nome": "UBS Tatuapé",
+    "bairro": "Tatuapé",
+    "endereco": "Rua Tuiuti, 987",
+    "cep": "03081-000",
+    "coordenadas": {
+      "lat": -23.5405,
+      "lng": -46.5755
+    },
+    "telefone": "(11) 2765-4321",
+    "horarioFuncionamento": "Segunda a Sexta: 8h às 17h | Sábado: 8h às 13h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 240,
+        "status": "disponivel"
+      },
+      {
+        "id": "influenza",
+        "estoque": 190,
+        "status": "disponivel"
+      },
+      {
+        "id": "hepatite-b",
+        "estoque": 100,
+        "status": "disponivel"
+      },
+      {
+        "id": "triplice-viral",
+        "estoque": 65,
+        "status": "disponivel"
+      },
+      {
+        "id": "varicela",
+        "estoque": 18,
+        "status": "critico"
+      },
+      {
+        "id": "pneumococica",
+        "estoque": 45,
+        "status": "disponivel"
+      }
+    ],
+    "slots": [
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30"
+    ]
+  },
+  {
+    "id": "posto-7",
+    "nome": "UBS Butantã",
+    "bairro": "Butantã",
+    "endereco": "Av. Vital Brasil, 147",
+    "cep": "05503-000",
+    "coordenadas": {
+      "lat": -23.5732,
+      "lng": -46.7262
+    },
+    "telefone": "(11) 3721-9876",
+    "horarioFuncionamento": "Segunda a Sexta: 7h às 18h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 280,
+        "status": "disponivel"
+      },
+      {
+        "id": "influenza",
+        "estoque": 210,
+        "status": "disponivel"
+      },
+      {
+        "id": "hepatite-a",
+        "estoque": 90,
+        "status": "disponivel"
+      },
+      {
+        "id": "hepatite-b",
+        "estoque": 95,
+        "status": "disponivel"
+      },
+      {
+        "id": "meningococica-c",
+        "estoque": 70,
+        "status": "disponivel"
+      }
+    ],
+    "slots": [
+      "07:00",
+      "07:30",
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30",
+      "17:00",
+      "17:30"
+    ]
+  },
+  {
+    "id": "posto-8",
+    "nome": "UBS Ipiranga",
+    "bairro": "Ipiranga",
+    "endereco": "Rua Bom Pastor, 258",
+    "cep": "04203-000",
+    "coordenadas": {
+      "lat": -23.5920,
+      "lng": -46.6100
+    },
+    "telefone": "(11) 2274-5678",
+    "horarioFuncionamento": "Segunda a Sexta: 8h às 17h",
+    "vacinas": [
+      {
+        "id": "covid-19",
+        "estoque": 130,
+        "status": "disponivel"
+      },
+      {
+        "id": "influenza",
+        "estoque": 140,
+        "status": "disponivel"
+      },
+      {
+        "id": "dtpa",
+        "estoque": 8,
+        "status": "critico"
+      },
+      {
+        "id": "rotavirus",
+        "estoque": 35,
+        "status": "disponivel"
+      },
+      {
+        "id": "hpv",
+        "estoque": 42,
+        "status": "disponivel"
+      }
+    ],
+    "slots": [
+      "08:00",
+      "08:30",
+      "09:00",
+      "09:30",
+      "10:00",
+      "10:30",
+      "11:00",
+      "11:30",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "15:30",
+      "16:00",
+      "16:30"
+    ]
+  }
+]
